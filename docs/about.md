@@ -32,6 +32,16 @@
   </div>
 </div>
 
-<b> Senior Software Engineer | Distributed Systems | CI/CD | Platform Productivity | Researcher | Open-Source Contributor </b>
+<b> Senior Member of Technical Staff | Distributed Systems | CI/CD | Platform Productivity | Researcher | Open-Source Contributor </b>
 
-I'm a Senior Software Engineer at Salesforce, building developer-centric systems that enable safe, reliable collaboration. Focused on reducing friction in the development lifecycle while maintaining strong governance and quality standards. Designed to scale across teams, ensuring consistency, resilience, and trust in every change.
+I'm a Senior Member of Technical Staff at Salesforce, where I build developer-centric systems that help teams ship changes safely and reliably. My goal is less friction in the development lifecycle without weaker governance or quality.
+
+Over 8+ years in software engineering, I've made large systems faster, more reliable and cheaper to run. Some results I'm proud of:
+
+- **Agentic AI for operations:** architected a system that monitors cloud infrastructure, detects anomalies, traces root causes and fixes issues automatically, cutting manual intervention by 80% and downtime by 60%.
+- **Performance:** cut batch processing from about 4 hours to 15 minutes (roughly 94%) through architectural redesign, parallel execution and better resource use.
+- **Scale and cost:** architected cloud-native distributed systems that handle 10x higher workloads at 99.99% availability, while lowering infrastructure costs by 40%.
+
+Away from the keyboard, I'm usually on a spontaneous road trip, finding hidden spots and photographing landscapes. Reach out if you'd like to talk about developer platforms, agentic AI, distributed systems or where to drive next.
+
+**Skills:** Agentic AI · Distributed Systems · Cloud-Native Architecture · System Design · Developer Productivity · CI/CD · Performance Optimization · High Availability · Infrastructure Monitoring · Cost Optimization
