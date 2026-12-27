@@ -1264,3 +1264,10 @@ html {
         opacity: 0.8;
     }
 }
+
+/* Designly links */
+.designly-link,
+.mobile-nav-menu a.designly-link {
+    color: var(--color-accent);
+    font-weight: 700;
+}
