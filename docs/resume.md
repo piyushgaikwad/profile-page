@@ -19,17 +19,17 @@
     <span class="timeline-dot"></span>
     <div class="timeline-header">
       <span class="timeline-org">Salesforce</span>
-      <span class="timeline-role">Senior Software Engineer</span>
+      <span class="timeline-role">Senior Member of Technical Staff </span>
       <span class="timeline-dates">Feb 2022 – <strong class="text-accent" style="color:#22c55e;"><b>Present</b></strong></span>
     </div>
-    <div class="timeline-meta">San Fransisco, CA, USA • Tech-Flex</div>
+    <div class="timeline-meta">San Francisco, CA, USA • Tech-Flex</div>
   </div>
 
   <div class="timeline-item">
     <span class="timeline-dot"></span>
     <div class="timeline-header">
       <span class="timeline-org">Hexaware</span>
-      <span class="timeline-role">Senior Software Engineer</span>
+      <span class="timeline-role">Senior Software Engineer </span>
       <span class="timeline-dates">April 2021 – Feb 2022</span>
     </div>
     <div class="timeline-meta">Remote </div>
@@ -44,7 +44,7 @@
       <span class="timeline-dates">Aug 2019 – April 2021</span>
     </div>
     <div class="timeline-meta">Master of Science(MS) in Computer Science</div>
-    <div class="timeline-meta">Distiction • Academic Scholarship</div>
+    <div class="timeline-meta">Distinction • Academic Scholarship</div>
   </div>
  
   <div class="timeline-item">
@@ -66,7 +66,7 @@
       <span class="timeline-role">Software Engineer</span>
       <span class="timeline-dates">July 2017 – March 2019</span>
     </div>
-    <div class="timeline-meta">Maharashtra • On-site</div>
+    <div class="timeline-meta">On-site</div>
     <!-- <div class="timeline-desc">Worked on Hyperledger blockchain to store information through API integration.  -->
     <!-- <span class="text-accent">Acquired by Salesforce</span>.</div> -->
   </div>
@@ -78,7 +78,7 @@
       <span class="timeline-dates">June 2013 – July 2017</span>
     </div>
     <div class="timeline-meta">Bachelors degree in Computer Engineering</div>
-    <div class="timeline-meta">Distiction</div>
+    <div class="timeline-meta">Distinction</div>
   </div>
 
 </div>
